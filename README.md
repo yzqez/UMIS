@@ -9,7 +9,7 @@ The MAST dataset consists of image pairs collected for maritime image stitching 
 Approximately 50% of the complete dataset is currently publicly available. The remaining data will be released upon publication of the associated paper.
 
 ## Data Availability
-A subset of the MAST dataset is publicly available for preliminary inspection and evaluation. The complete dataset will be made publicly available through this repository upon publication of the associated paper.
+A subset of the MAST dataset is publicly available for preliminary inspection and evaluation. As the complete MAST dataset exceeds 1GB in size, a public link to cloud storage will be provided in this repository upon publication of the associated paper.
 
 ## Citation
 Citation information will be updated upon publication.
