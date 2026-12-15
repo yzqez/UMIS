@@ -1,2 +1,18 @@
 # UMIS
 Official repository for UMIS and the MAST dataset for maritime image stitching.
+
+## Overview
+This repository provides the MAST dataset for maritime image stitching research. The dataset is designed to support the development and evaluation of image stitching methods in maritime environments.
+
+## MAST Dataset
+The MAST dataset consists of image pairs collected for maritime image stitching research.
+Approximately 50% of the complete dataset is currently publicly available. The remaining data will be released upon publication of the associated paper.
+
+## Data Availability
+A subset of the MAST dataset is publicly available for preliminary inspection and evaluation. The complete dataset will be made publicly available through this repository upon publication of the associated paper.
+
+## Citation
+Citation information will be updated upon publication.
+
+## Contact
+For questions regarding the dataset, please open an issue in this repository.
