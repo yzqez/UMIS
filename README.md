@@ -15,7 +15,7 @@ Approximately 50% of the complete dataset is currently publicly available. The r
 | MAST v1.0 | 100% | >1 GB | Upon publication |
 
 ## Data Availability
-A subset of the MAST dataset is publicly available for preliminary inspection and evaluation. As the complete MAST dataset exceeds 1GB in size, a public link to cloud storage will be provided in this repository upon publication of the associated paper.
+A subset of the MAST dataset is publicly available for preliminary inspection and evaluation. As the complete MAST dataset exceeds 1 GB in size, a public link to cloud storage will be provided in this repository upon publication of the associated paper.
 
 ## Citation
 Citation information will be updated upon publication.
