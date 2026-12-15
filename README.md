@@ -1,4 +1,4 @@
-# UMIS
+# UMIS(Cross-Scale Evidence Fusion for Unsupervised Multi-View Maritime Image Stitching)
 Official repository for UMIS and the MAST dataset for maritime image stitching.
 
 ## Overview
